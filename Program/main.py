@@ -1,0 +1,1 @@
+# This will be where the main file will sit that will call "fileconverter.py", "fileformatexaminer.py", and "ssnidentifier.py" to take in the document, check if it is valid, convert it to a format that can be examined, and then examine it for SSN values.
