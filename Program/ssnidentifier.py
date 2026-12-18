@@ -2,6 +2,7 @@
 import numpy as np
 import math
 import statistics
+import re
 import nltk
 nltk.download('punkt_tab')
 from nltk.tokenize import word_tokenize
